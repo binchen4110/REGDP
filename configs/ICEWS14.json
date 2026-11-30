@@ -1,0 +1,6 @@
+{
+  "dataset": "ICEWS14",
+  "history_len": 9,
+  "te_topk": 50,
+  "es_topk": 50
+}
