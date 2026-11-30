@@ -65,15 +65,7 @@ nohup bash scripts/python_env.sh -u main.py -d ICEWS05-15 --gpu 0 --output runs/
 nohup bash scripts/python_env.sh -u main.py -d GDELT --gpu 0 --output runs/GDELT > gdelt.log 2>&1 &
 ```
 
-Choose the GPU index for each job according to the available devices. The batch launcher distributes all four datasets across the requested GPUs, trains each model, and independently reloads its best checkpoint for testing.
-
-```bash
-bash scripts/python_env.sh scripts/run_all_datasets.py --gpus 0 1 --output runs
-```
-
 ## Test
-
-Reload a newly trained model using its training output directory.
 
 ```bash
 bash scripts/python_env.sh main.py -d ICEWS14 --gpu 0 --output runs/ICEWS14 --test
